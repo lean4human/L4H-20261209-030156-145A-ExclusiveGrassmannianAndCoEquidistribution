@@ -24,6 +24,30 @@
           "value": "两个蕴含分别检验整列模长的置换对称性与对偶框架的唯一最优性之间的关系，其中最优性指使最大的非对角相关性达到最小。"
         }
       },
+      "review": {
+        "boundary_cases": "The manuscript specifies zero coherence when the off-diagonal index set is empty. The whole-column permutation clause includes diagonal entries at every size.",
+        "correspondence": {
+          "conclusion": "A pair is exclusive Grassmannian if and only if it is co-equidistributed.",
+          "correspondence": "The coordinate reconstruction identity supplies both frame conditions and the two adjoint reconstruction maps. Entrywise norms agree with the inner product magnitudes. Finite off-diagonal suprema express coherence, and a permutation on Fin k witnesses equality of the whole column magnitude multisets.",
+          "definitions": "Definitions 1 and 3 fix finite frame duality, Definition 34 and the surrounding discussion specify uniqueness of coherence minimization, and the paragraph before Corollary 40 defines co-equidistribution.",
+          "hypotheses": "Real or complex finite-dimensional spaces, finite indexed dual frames, and k ≥ n.",
+          "reviewer": "site-review-8hLD43CXJBOgZ0mOmBxgnJv6gDFWAuY5HjQBCWNDP34",
+          "scope": "The frozen target records the entire first sentence of Conjecture 43. The canonicality sentence, Conjectures 41 and 42, and the weighted-frame question in Remark 29 have separate hypotheses or conclusions.",
+          "source_statement": "Cross-Frame Potential, arXiv:2205.05613v3, §4.2, p. 17, Conjecture 43, first sentence."
+        },
+        "dependencies": "The source is arXiv:2205.05613v3. The target imports Mathlib.Analysis.Complex.Basic. The disproof imports the exact target and Mathlib.",
+        "domains": "Finite coordinate families over the real and complex fields. Candidate duals are compared over the field of the given frame.",
+        "evidence": {
+          "audit_sha256": "d443dbd37627ac43a28eeb4bb5d02ad1b578aa090013917aeb193ca4a324b887",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ea0d717a3d2ba5d646eb42e4c62fa51dad370d864c539016ca5a01e7d89eacba"
+        },
+        "nonvacuity": "Examples 28 and 32 jointly witness both properties. The reviewed solution supplies a real counterexample to each implication.",
+        "preparer": "site-publication-9f620e31c95ff3d9590b0e4586920be455458a2c",
+        "reviewer": "site-review-8hLD43CXJBOgZ0mOmBxgnJv6gDFWAuY5HjQBCWNDP34",
+        "source_sha256": "73b3de3d9c64ed2b2d6c50fba8e4e119ab7058b27b6ae4de255048d39c1697be",
+        "target_digest": "4480031e5cac8c4eb911d9eb394482ce8934b7333918f4494a8501ee121518dd"
+      },
       "source": {
         "authors": [
           "Roza Aceska",
@@ -35,7 +59,7 @@
         "revision": "9f620e31c95ff3d9590b0e4586920be455458a2c",
         "sha256": "73b3de3d9c64ed2b2d6c50fba8e4e119ab7058b27b6ae4de255048d39c1697be"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "4480031e5cac8c4eb911d9eb394482ce8934b7333918f4494a8501ee121518dd"
     }
   }
