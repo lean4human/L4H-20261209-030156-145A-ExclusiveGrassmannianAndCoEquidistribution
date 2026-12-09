@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-030156-145A-ExclusiveGrassmannianAndCoEquidistribution",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $F=(f_i)_{i=1}^k$ be a frame of $\\mathbb{F}^n$, where $\\mathbb{F}$ is $\\mathbb{R}$ or $\\mathbb{C}$, and let $G=(g_i)_{i=1}^k$ be a dual frame of $F$. Define the coherence of the pair by\n$$\\mu(F,G)=\\max_{i\\ne j}|\\langle f_i,g_j\\rangle|.$$\nThe pair is **exclusive Grassmannian** if $G$ is the unique dual of $F$ attaining the smallest $\\mu(F,H)$ over all duals $H$ of $F$. The pair is **co-equidistributed** if for every two column indices $j,\\ell$ there exists a permutation $\\pi$ of $\\{1,\\dots,k\\}$ such that\n$$|\\langle f_i,g_j\\rangle|=|\\langle f_{\\pi(i)},g_\\ell\\rangle| \\qquad (1\\le i\\le k).$$\nConjecture 43 asserts that $(F,G)$ is an exclusive Grassmannian pair if and only if it is co-equidistributed.",
+          "title": "Aceska–Kaczanowski Conjecture 43 on exclusive Grassmannian pairs and co-equidistribution",
+          "value": "The two implications ask whether a symmetry of all column magnitudes characterizes uniqueness of a dual minimizing the largest off-diagonal correlation."
+        },
+        "zh": {
+          "statement": "设 $F=(f_i)_{i=1}^k$ 是 $\\mathbb{F}^n$ 的一个框架，其中 $\\mathbb{F}$ 为 $\\mathbb{R}$ 或 $\\mathbb{C}$，$G=(g_i)_{i=1}^k$ 是 $F$ 的一个对偶框架。定义框架对的相干度为\n$$\\mu(F,G)=\\max_{i\\ne j}|\\langle f_i,g_j\\rangle|.$$\n若 $G$ 是 $F$ 的所有对偶框架 $H$ 中唯一达到 $\\mu(F,H)$ 最小值的对偶，则称 $(F,G)$ 为**排他格拉斯曼对**。若对任意两个列指标 $j,\\ell$，都存在 $\\{1,\\dots,k\\}$ 的一个置换 $\\pi$，使得\n$$|\\langle f_i,g_j\\rangle|=|\\langle f_{\\pi(i)},g_\\ell\\rangle| \\qquad (1\\le i\\le k).$$\n则称 $(F,G)$ **共同等分布**。猜想 43 断言，$(F,G)$ 是排他格拉斯曼对当且仅当它共同等分布。",
+          "title": "Aceska–Kaczanowski 关于排他格拉斯曼对与共同等分布的猜想 43",
+          "value": "两个蕴含分别检验整列模长的置换对称性与对偶框架的唯一最优性之间的关系，其中最优性指使最大的非对角相关性达到最小。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Roza Aceska",
+          "McKenna Kaczanowski"
+        ],
+        "locator": "Section 4.2, Conjecture 43, p. 17, first sentence (both implications). Definition 34, pp. 13–14, and the co-equidistribution paragraph before Corollary 40, p. 16.",
+        "path": "README.md",
+        "prior_credit": "Aceska and Kaczanowski proposed the equivalence. Their Examples 28 and 32 give a pair exhibiting both properties. TrureTuring's archive for Conjecture 42 records exact rational column magnitudes for its unique minimizing dual, giving a forward counterexample at the arithmetic level.",
+        "revision": "9f620e31c95ff3d9590b0e4586920be455458a2c",
+        "sha256": "73b3de3d9c64ed2b2d6c50fba8e4e119ab7058b27b6ae4de255048d39c1697be"
+      },
+      "state": "preparing",
+      "target_digest": "4480031e5cac8c4eb911d9eb394482ce8934b7333918f4494a8501ee121518dd"
+    }
+  }
 }
