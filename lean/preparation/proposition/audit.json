@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A square frame has a unique dual. In dimension zero all columns are zero.",
+      "clause": "frame_and_dual",
+      "conclusion": "The coordinate equation yields the first reconstruction identity in Definition 3. Taking the adjoint yields the second, and each reconstruction identity gives spanning.",
+      "definitions": "The columns of F and G are the indexed vector families. The displayed coordinate equation is FG* = I.",
+      "dependencies": "Finite-dimensional Hilbert space coordinates and the adjoint. Lean uses RCLike and finite sums.",
+      "hypotheses": "The scalar field is real or complex and n ≤ k.",
+      "nonvacuity": "The real frame (2, 1) and the dual (2/5, 1/5) satisfy the reconstruction equation.",
+      "quantifiers": "For each scalar field and each finite dimension and frame length, duality is tested at every pair of coordinate indices.",
+      "scope_and_credit": "Aceska and Kaczanowski, Definitions 1 and 3, p. 3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty off-diagonal supremum is zero. For k ≤ 1 the stated frame and dual conditions give a unique G, and the permutation condition holds.",
+      "clause": "exclusive_grassmannian",
+      "conclusion": "G is the unique dual minimizing the maximum off-diagonal cross correlation.",
+      "definitions": "The off-diagonal maximum is the finite NNReal supremum of the cross-Gramian magnitudes. The first comparison asserts minimality. The second identifies every dual attaining that value with G.",
+      "dependencies": "Definition 34 and the discussion of exclusivity on pp. 14 and 17.",
+      "hypotheses": "The target supplies IsDual F G. Competitors satisfy the same reconstruction equation with F.",
+      "nonvacuity": "Example 32 gives an exclusive pair and Example 31 gives multiple minimizers.",
+      "quantifiers": "Both comparison clauses range over every same-field dual H of the fixed F. The supremum ranges over every ordered pair of distinct indices.",
+      "scope_and_credit": "Aceska and Kaczanowski define the coherence on p. 12 and the minimization in Definition 34 on p. 13.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For k = 0 there are no column pairs. For k = 1 the identity permutation suffices.",
+      "clause": "co_equidistribution",
+      "conclusion": "The entire column magnitude multisets agree, including diagonal entries and multiplicities.",
+      "definitions": "The magnitude of the cross-Gramian entry in row i and column j is the norm of the coordinate inner product.",
+      "dependencies": "Finite index permutations and the absolute value of the cross inner product.",
+      "hypotheses": "The two columns belong to the same cross-Gramian of a frame and its dual.",
+      "nonvacuity": "Example 28 gives a co-equidistributed pair. The magnitudes of the two columns for F = (2, 1) and G = (2/5, 1/5) have different maxima.",
+      "quantifiers": "Each pair of column indices admits a row permutation that works for every row index.",
+      "scope_and_credit": "Aceska and Kaczanowski, p. 16, the paragraph preceding Corollary 40.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The stated zero convention covers empty off-diagonal sets. Both counterexamples use nonempty sets of off-diagonal entries.",
+      "clause": "equivalence",
+      "conclusion": "The first sentence of Conjecture 43 equates unique coherence minimization with co-equidistribution.",
+      "definitions": "Claim places both implications under the same dimension, size and reconstruction assumptions.",
+      "dependencies": "Mathlib supplies the formalization primitives. The local disproof uses the frozen target and Mathlib tactics.",
+      "hypotheses": "F and G form a finite dual pair. The biconditional has no extra normalization, equal-norm or tight-frame hypothesis.",
+      "nonvacuity": "The real witnesses have (n, k) equal to (1, 2) and (2, 4). One is exclusively minimizing with unequal column magnitude multisets. The other has equal column magnitude multisets and two minimizers.",
+      "quantifiers": "In each of the real and complex cases, all admissible n, k, F and G satisfy the biconditional.",
+      "scope_and_credit": "Roza Aceska and McKenna Kaczanowski, Conjecture 43, first sentence, p. 17 of arXiv:2205.05613v3. The second sentence concerns canonicality and is a separate assertion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ea0d717a3d2ba5d646eb42e4c62fa51dad370d864c539016ca5a01e7d89eacba",
+  "repository": "lean4human/L4H-20261209-030156-145A-ExclusiveGrassmannianAndCoEquidistribution",
+  "reviewer_operation": "site-review-8hLD43CXJBOgZ0mOmBxgnJv6gDFWAuY5HjQBCWNDP34",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original first sentence, frozen bilingual publication content and official Target.lean agree on the dual-pair domain, the unique off-diagonal minimizer, the whole-column permutation condition and the two directions. The first reference credits both source authors at the verified 2022 version and page. The explicit empty-index convention preserves the trivial cases. The locator records the first-sentence scope.",
+  "source_digest": "73b3de3d9c64ed2b2d6c50fba8e4e119ab7058b27b6ae4de255048d39c1697be",
+  "target_id": "proposition"
+}

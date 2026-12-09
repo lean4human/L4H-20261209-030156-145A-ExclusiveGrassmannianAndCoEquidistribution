@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $F=(f_i)_{i=1}^k$ be a frame of $\\mathbb{F}^n$, where $\\mathbb{F}$ is $\\mathbb{R}$ or $\\mathbb{C}$, and let $G=(g_i)_{i=1}^k$ be a dual frame of $F$.",
+      "id": "frame_and_dual",
+      "lean_fragment": "∀ a b, (∑ i, F a i * star (G b i)) = if a = b then 1 else 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The pair is **exclusive Grassmannian** if $G$ is the unique dual of $F$ attaining the smallest $\\mu(F,H)$ over all duals $H$ of $F$.",
+      "id": "exclusive_grassmannian",
+      "lean_fragment": "AceskaKaczanowski43.coherence F H ≤ AceskaKaczanowski43.coherence F G → H = G",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The pair is **co-equidistributed** if for every two column indices $j,\\ell$ there exists a permutation $\\pi$ of $\\{1,\\dots,k\\}$ such that\n$$|\\langle f_i,g_j\\rangle|=|\\langle f_{\\pi(i)},g_\\ell\\rangle| \\qquad (1\\le i\\le k).$$",
+      "id": "co_equidistribution",
+      "lean_fragment": "∀ j l, ∃ π : Equiv.Perm (Fin k), ∀ i,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Conjecture 43 asserts that $(F,G)$ is an exclusive Grassmannian pair if and only if it is co-equidistributed.",
+      "id": "equivalence",
+      "lean_fragment": "AceskaKaczanowski43.Claim ℝ ∧ AceskaKaczanowski43.Claim ℂ",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-9f620e31c95ff3d9590b0e4586920be455458a2c",
+  "reading": {
+    "en": {
+      "contribution": "The proposition states both implications for all finite real or complex dual pairs, with the minimization taken over all duals of the given frame.",
+      "credit": "Roza Aceska and McKenna Kaczanowski posed the equivalence in Cross-Frame Potential, arXiv:2205.05613v3, §4.2, p. 17. Their Examples 28 and 32 give a pair with both properties. The fixed TrureTuring Conjecture 42 dossier derives a forward counterexample by exact rational arithmetic. The reviewed Lean solution independently formalizes counterexamples to both implications.",
+      "motivation": "The conjecture asks whether a symmetry of the cross-Gramian characterizes unique minimization of the largest off-diagonal correlation.",
+      "statement": "Let $F=(f_i)_{i=1}^k$ be a frame of $\\mathbb{F}^n$, where $\\mathbb{F}$ is $\\mathbb{R}$ or $\\mathbb{C}$, and let $G=(g_i)_{i=1}^k$ be a dual frame of $F$. Define the coherence of the pair by\n$$\\mu(F,G)=\\max_{i\\ne j}|\\langle f_i,g_j\\rangle|.$$\nThe pair is **exclusive Grassmannian** if $G$ is the unique dual of $F$ attaining the smallest $\\mu(F,H)$ over all duals $H$ of $F$. The pair is **co-equidistributed** if for every two column indices $j,\\ell$ there exists a permutation $\\pi$ of $\\{1,\\dots,k\\}$ such that\n$$|\\langle f_i,g_j\\rangle|=|\\langle f_{\\pi(i)},g_\\ell\\rangle| \\qquad (1\\le i\\le k).$$\nConjecture 43 asserts that $(F,G)$ is an exclusive Grassmannian pair if and only if it is co-equidistributed.",
+      "title": "Aceska–Kaczanowski Conjecture 43 on exclusive Grassmannian pairs and co-equidistribution"
+    },
+    "zh": {
+      "contribution": "冻结命题对实域和复域上的所有有限对偶框架对陈述两个蕴含。最小化范围是给定框架的全部同域对偶。",
+      "credit": "Roza Aceska 与 McKenna Kaczanowski 在《Cross-Frame Potential》arXiv:2205.05613v3 第 4.2 节第 17 页提出这一等价。例 28 与例 32 给出两种性质同时成立的实例。TrureTuring 的猜想 42 固定档案以精确有理数计算给出一个正向反例。经评审的 Lean 解答直接形式化了两个方向的反例。",
+      "motivation": "猜想询问交叉 Gram 矩阵的整列模长对称性是否刻画最大非对角相关的唯一最优对偶。",
+      "statement": "设 $F=(f_i)_{i=1}^k$ 是 $\\mathbb{F}^n$ 的一个框架，其中 $\\mathbb{F}$ 为 $\\mathbb{R}$ 或 $\\mathbb{C}$，$G=(g_i)_{i=1}^k$ 是 $F$ 的一个对偶框架。定义框架对的相干度为\n$$\\mu(F,G)=\\max_{i\\ne j}|\\langle f_i,g_j\\rangle|.$$\n若 $G$ 是 $F$ 的所有对偶框架 $H$ 中唯一达到 $\\mu(F,H)$ 最小值的对偶，则称 $(F,G)$ 为**排他格拉斯曼对**。若对任意两个列指标 $j,\\ell$，都存在 $\\{1,\\dots,k\\}$ 的一个置换 $\\pi$，使得\n$$|\\langle f_i,g_j\\rangle|=|\\langle f_{\\pi(i)},g_\\ell\\rangle| \\qquad (1\\le i\\le k).$$\n则称 $(F,G)$ **共同等分布**。猜想 43 断言，$(F,G)$ 是排他格拉斯曼对当且仅当它共同等分布。",
+      "title": "Aceska–Kaczanowski 关于排他格拉斯曼对与共同等分布的猜想 43"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-030156-145A-ExclusiveGrassmannianAndCoEquidistribution",
+  "review_scope": {
+    "boundary_cases": "The manuscript specifies zero coherence when the off-diagonal index set is empty. The whole-column permutation clause includes diagonal entries at every size.",
+    "correspondence": {
+      "conclusion": "A pair is exclusive Grassmannian if and only if it is co-equidistributed.",
+      "correspondence": "The coordinate reconstruction identity supplies both frame conditions and the two adjoint reconstruction maps. Entrywise norms agree with the inner product magnitudes. Finite off-diagonal suprema express coherence, and a permutation on Fin k witnesses equality of the whole column magnitude multisets.",
+      "definitions": "Definitions 1 and 3 fix finite frame duality, Definition 34 and the surrounding discussion specify uniqueness of coherence minimization, and the paragraph before Corollary 40 defines co-equidistribution.",
+      "hypotheses": "Real or complex finite-dimensional spaces, finite indexed dual frames, and k ≥ n.",
+      "reviewer": "site-review-8hLD43CXJBOgZ0mOmBxgnJv6gDFWAuY5HjQBCWNDP34",
+      "scope": "The frozen target records the entire first sentence of Conjecture 43. The canonicality sentence, Conjectures 41 and 42, and the weighted-frame question in Remark 29 have separate hypotheses or conclusions.",
+      "source_statement": "Cross-Frame Potential, arXiv:2205.05613v3, §4.2, p. 17, Conjecture 43, first sentence."
+    },
+    "dependencies": "The source is arXiv:2205.05613v3. The target imports Mathlib.Analysis.Complex.Basic. The disproof imports the exact target and Mathlib.",
+    "domains": "Finite coordinate families over the real and complex fields. Candidate duals are compared over the field of the given frame.",
+    "nonvacuity": "Examples 28 and 32 jointly witness both properties. The reviewed solution supplies a real counterexample to each implication.",
+    "preparer": "site-publication-9f620e31c95ff3d9590b0e4586920be455458a2c",
+    "reviewer": "site-review-8hLD43CXJBOgZ0mOmBxgnJv6gDFWAuY5HjQBCWNDP34",
+    "source_sha256": "73b3de3d9c64ed2b2d6c50fba8e4e119ab7058b27b6ae4de255048d39c1697be",
+    "target_digest": "4480031e5cac8c4eb911d9eb394482ce8934b7333918f4494a8501ee121518dd"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Roza Aceska",
+      "McKenna Kaczanowski"
+    ],
+    "locator": "Section 4.2, Conjecture 43, p. 17, first sentence (both implications). Definition 34, pp. 13–14, and the co-equidistribution paragraph before Corollary 40, p. 16.",
+    "path": "README.md",
+    "prior_credit": "Aceska and Kaczanowski proposed the equivalence. Their Examples 28 and 32 give a pair exhibiting both properties. TrureTuring's archive for Conjecture 42 records exact rational column magnitudes for its unique minimizing dual, giving a forward counterexample at the arithmetic level.",
+    "revision": "9f620e31c95ff3d9590b0e4586920be455458a2c",
+    "sha256": "73b3de3d9c64ed2b2d6c50fba8e4e119ab7058b27b6ae4de255048d39c1697be"
+  },
+  "source_digest": "73b3de3d9c64ed2b2d6c50fba8e4e119ab7058b27b6ae4de255048d39c1697be",
+  "sources": {
+    "README.md": {
+      "sha256": "73b3de3d9c64ed2b2d6c50fba8e4e119ab7058b27b6ae4de255048d39c1697be"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Complex.Basic\n\nopen scoped BigOperators\n\n/-- The coordinate form of dual reconstruction, `F G* = I`.\nTaking the adjoint gives `G F* = I`. Both families therefore span. -/\ndef AceskaKaczanowski43.IsDual {𝕜 : Type} [RCLike 𝕜] {n k : ℕ}\n    (F G : Fin n → Fin k → 𝕜) : Prop :=\n  ∀ a b, (∑ i, F a i * star (G b i)) = if a = b then 1 else 0\n\n/-- The magnitude of entry `(i,j)` in the cross-Gramian. -/\nnoncomputable def AceskaKaczanowski43.crossMagnitude {𝕜 : Type} [RCLike 𝕜] {n k : ℕ}\n    (F G : Fin n → Fin k → 𝕜) (i j : Fin k) : NNReal :=\n  ‖∑ a, F a i * star (G a j)‖₊\n\n/-- The maximum over off-diagonal entries, taken as zero if there are none. -/\nnoncomputable def AceskaKaczanowski43.coherence {𝕜 : Type} [RCLike 𝕜] {n k : ℕ}\n    (F G : Fin n → Fin k → 𝕜) : NNReal :=\n  ((Finset.univ : Finset (Fin k × Fin k)).filter (fun p => p.1 ≠ p.2)).sup\n    (fun p => AceskaKaczanowski43.crossMagnitude F G p.1 p.2)\n\n/-- Among all duals of `F`, the given dual `G` uniquely minimizes coherence.\nThe duality of `G` is supplied in the target. -/\ndef AceskaKaczanowski43.Exclusive {𝕜 : Type} [RCLike 𝕜] {n k : ℕ}\n    (F G : Fin n → Fin k → 𝕜) : Prop :=\n  (∀ H, AceskaKaczanowski43.IsDual F H →\n    AceskaKaczanowski43.coherence F G ≤ AceskaKaczanowski43.coherence F H) ∧\n  (∀ H, AceskaKaczanowski43.IsDual F H →\n    AceskaKaczanowski43.coherence F H ≤ AceskaKaczanowski43.coherence F G → H = G)\n\n/-- Every pair of whole columns has the same magnitudes up to a permutation. -/\ndef AceskaKaczanowski43.CoEquidistributed {𝕜 : Type} [RCLike 𝕜] {n k : ℕ}\n    (F G : Fin n → Fin k → 𝕜) : Prop :=\n  ∀ j l, ∃ π : Equiv.Perm (Fin k), ∀ i,\n    AceskaKaczanowski43.crossMagnitude F G i j =\n      AceskaKaczanowski43.crossMagnitude F G (π i) l\n\ndef AceskaKaczanowski43.Claim (𝕜 : Type) [RCLike 𝕜] : Prop :=\n  ∀ n k (F G : Fin n → Fin k → 𝕜), n ≤ k → AceskaKaczanowski43.IsDual F G →\n    (AceskaKaczanowski43.Exclusive F G ↔ AceskaKaczanowski43.CoEquidistributed F G)\n\n/-- The equivalence in Aceska and Kaczanowski, Conjecture 43, arXiv:2205.05613v3. -/\ndef wishpool_target_prop : Prop :=\n  AceskaKaczanowski43.Claim ℝ ∧ AceskaKaczanowski43.Claim ℂ\n",
+    "state": "preparing",
+    "target_digest": "4480031e5cac8c4eb911d9eb394482ce8934b7333918f4494a8501ee121518dd"
+  },
+  "target_id": "proposition"
+}
